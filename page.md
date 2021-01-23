@@ -5,7 +5,9 @@ El cifrado es un proceso que transforma la información original en una forma ir
 ![](https://raw.githubusercontent.com/CarlosFranTorresMartinez/Algoritmo_Criptografico/blowfish/asset/procesocifrado.png)
 ## # ¿Qué es el descifrado?
 El descifrado i es un proceso de conversión de datos codificados / encriptados en una forma que es fácil de leer y entendido por un humano o un ordenador. Este método se realiza descifrando el texto manualmente o utilizando claves que se utilizan para cifrar los datos originales.
+
 ![](https://raw.githubusercontent.com/CarlosFranTorresMartinez/Algoritmo_Criptografico/blowfish/asset/procesodesifrado.png)
+
 ## ¿Y qué es el método de criptografía Blowfish?
 Blowfish es un método de cifrado que es un arma muy potente contra los piratas informáticos y los ciberdelincuentes. Se utiliza en una amplia gama de productos, incluidas algunas herramientas seguras de cifrado de correo electrónico, software de respaldo, herramientas de administración de contraseñas y TiVo.
 Blowfish fue desarrollado en 1993 por Bruce Schneier. Es un cifrado de bloque simétrico . 
