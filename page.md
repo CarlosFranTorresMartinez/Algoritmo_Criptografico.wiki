@@ -1,7 +1,7 @@
 # Algoritmo_Criptografico
 ¿Qué es el cifrado?
 El cifrado es un proceso que transforma la información original en una forma irreconocible. Esta nueva forma del mensaje es completamente diferente del mensaje original. Es por eso que un pirata informático no puede leer los datos, ya que los remitentes utilizan un algoritmo de cifrado. El cifrado generalmente se realiza mediante algoritmos clave.
-https://raw.githubusercontent.com/CarlosFranTorresMartinez/Algoritmo_Criptografico/blowfish/asset/procesocifrado.png
+![](https://raw.githubusercontent.com/CarlosFranTorresMartinez/Algoritmo_Criptografico/blowfish/asset/procesocifrado.png)
 Los datos están encriptados para evitar robos. Sin embargo, muchas empresas conocidas también cifran datos para mantener su secreto comercial frente a sus competidores.
 ¿Qué es el descifrado?
 El descifrado i es un proceso de conversión de datos codificados / encriptados en una forma que es fácil de leer y entendido por un humano o un ordenador. Este método se realiza descifrando el texto manualmente o utilizando claves que se utilizan para cifrar los datos originales.
